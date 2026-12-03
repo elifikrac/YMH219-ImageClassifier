@@ -1,0 +1,39 @@
+## Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+.vs/
+
+## Kullanıcıya özel dosyalar
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+## Test / analiz çıktıları
+TestResults/
+*.trx
+*.coverage
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## İşletim sistemi dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## ML.NET eğitim çalışma klasörü (indirilen hazır ağ ve ara dosyalar)
+workspace/
