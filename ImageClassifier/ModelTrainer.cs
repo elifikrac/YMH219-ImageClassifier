@@ -52,6 +52,7 @@ namespace ImageClassifier
             options.LearningRate = 0.01f;
             options.WorkspacePath = workspacePath;
             options.TestOnTrainSet = false;
+            options.EarlyStoppingCriteria = null; // erken durdurma kapalı: 20 tur eksiksiz eğitilir
 
             // Eğitim adımları: etiketi sayıya çevir -> resmi oku -> sınıflandırıcı -> etiketi yazıya çevir
             IEstimator<ITransformer> pipeline = mlContext.Transforms.Conversion.MapValueToKey("LabelAsKey", "Label")
